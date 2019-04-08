@@ -1,0 +1,7 @@
+### PHPStorm ###
+.idea/*
+.editorconfig
+
+### Composer ###
+composer.lock
+/vendor/
