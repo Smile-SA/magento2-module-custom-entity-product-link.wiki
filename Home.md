@@ -3,3 +3,4 @@
 ## User's Guide
 
 * [Getting Started](GettingStarted)
+* [Link product to custom entities](CustomEntityProductAttribute)
