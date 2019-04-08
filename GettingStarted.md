@@ -20,8 +20,11 @@ Congrats, this module is now installed.
 
 This module require [Smile Custom Entity](https://github.com/Smile-SA/magento2-module-custom-entity) module.
 
-With composer, the dependency is automatically installed. But take the time to read the [module documentation](https://github.com/Smile-SA/magento2-module-custom-entity/wiki) for:
+With composer, the dependencies are automatically installed. 
 
+But take the time to read [Smile Elasticsuite](https://github.com/Smile-SA/elasticsuite/wiki) and [Custom Entity](https://github.com/Smile-SA/magento2-module-custom-entity/wiki) documentation for:
+
+* install elasticsearch and configure elasticsuite
 * create an entity attribute
 * create entity type
 * create an entity
