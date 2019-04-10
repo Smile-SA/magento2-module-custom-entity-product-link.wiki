@@ -4,6 +4,7 @@
 
 * [Getting Started](GettingStarted)
 * [Link product to custom entities](CustomEntityProductAttribute)
+* [View products in custom entity](ProductsInCustomEntity)
 
 ## Developer's Guide
 
