@@ -4,3 +4,8 @@
 
 * [Getting Started](GettingStarted)
 * [Link product to custom entities](CustomEntityProductAttribute)
+
+## Developer's Guide
+
+* [Change the rendering of custom entities in product details](AttributeFrontendRenderer)
+* [Show custom entities in the product list](AttributeInProductList)
