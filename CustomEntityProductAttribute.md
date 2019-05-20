@@ -7,7 +7,7 @@ In Product Attributes (Stores > Attributes > Product), create a new attribute an
 
 Below, a new field `Custom entity type` request to choose the type of entity:
 
-![Product attribute form](https://github.com/Smile-SA/magento2-module-gift-sales-rule/blob/master/doc/static/configuration.png)
+![Product attribute form](./static/product_attribute.png)
 
 Below are the important configurations:
 
